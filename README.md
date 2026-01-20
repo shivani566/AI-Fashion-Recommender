@@ -3,6 +3,8 @@ similarity, color harmony, style balance, occasion fit, and user feedback–driv
 
 This project combines computer vision, rule-based reasoning, and an online learning ranker to simulate how real-world recommendation systems evolve with user interaction.
 
+
+
 🚀 Key Features
 
 Vision-based similarity using image embeddings (cosine similarity)
@@ -20,7 +22,11 @@ Explainable recommendations (why this item was suggested)
 Streamlit UI for interactive demo
 
 
+
+
+
 🧠 System Architecture
+
 Image Upload
    ↓
 Feature Extraction (Vision Embeddings)
@@ -38,6 +44,9 @@ Online Learning Ranker (Linear Model)
 Final Ranking + Explanation
    ↓
 User Feedback → Model Update
+
+
+
 
 
 📊 Ranking Logic
@@ -62,6 +71,9 @@ These are combined into a feature vector:
 A lightweight online linear ranker learns weights from user feedback (👍 Like).
 
 
+
+
+
 🧪 Learning From Feedback
 
 User clicks are logged
@@ -73,6 +85,9 @@ Model stored in data/ranker.pkl
 Cold-start safe (falls back to default weights)
 
 This simulates real recommender system learning, not static scoring.
+
+
+
 
 
 🖥️ Tech Stack
@@ -88,6 +103,10 @@ NumPy
 PIL
 
 Pickle – model persistence
+
+
+
+
 
 
 
@@ -113,12 +132,6 @@ ai-fashion-recommendation/
 
 
 
-▶️ How to Run
-pip install -r requirements.txt
-streamlit run app.py
-
-
-Upload a clothing image → get recommendations → like items → model learns.
 
 
 
@@ -128,6 +141,19 @@ streamlit run app.py
 
 
 Upload a clothing image → get recommendations → like items → model learns.
+
+
+
+
+
+▶️ How to Run
+pip install -r requirements.txt
+streamlit run app.py
+
+
+Upload a clothing image → get recommendations → like items → model learns.
+
+
 
 
 

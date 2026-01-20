@@ -1,0 +1,20 @@
+# virtual environment
+venv/
+.env/
+
+# python cache
+__pycache__/
+*.pyc
+
+# model & learning artifacts
+data/*.pkl
+data/feedback.json
+data/learned_weights.json
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# temp images
+temp_*.jpg
+temp_*.png

@@ -1,0 +1,13 @@
+{
+  "demo_user": {
+    "preferred_colors": {
+      "blue": 7
+    },
+    "preferred_fit": {
+      "slim": 7
+    },
+    "preferred_style": {
+      "casual": 7
+    }
+  }
+}
